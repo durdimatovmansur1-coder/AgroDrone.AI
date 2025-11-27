@@ -1,0 +1,7 @@
+{
+  "name": "AgroDrone AI - Smart Farming",
+  "description": "AI asosida ekin kasalliklarini erta aniqlovchi va aniq purkashni boshqaruvchi dron tizimi loyihasi taqdimoti.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
