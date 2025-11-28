@@ -16,7 +16,7 @@ export const Efficiency = () => {
                whileInView={{ x: 0, opacity: 1 }}
                viewport={{ once: true }}
                className="glass-panel p-6 rounded-2xl flex items-center gap-6"
-            >
+            > 
                <div className="w-16 h-16 rounded-2xl bg-red-500/10 flex items-center justify-center text-red-500">
                   <TrendingDown size={32} />
                </div>
